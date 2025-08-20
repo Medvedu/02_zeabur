@@ -1,0 +1,2 @@
+typing:
+	uv run mypy .

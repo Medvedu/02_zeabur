@@ -1,0 +1,19 @@
+[project]
+name = "02-zeabur"
+version = "1.0.0"
+requires-python = "==3.13.4"
+
+[tool.isort]
+profile = "black"
+
+[tool.pytest.ini_options]
+testpaths = [
+    "tests"
+]
+pythonpath = ["src"]
+addopts = "-v"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.17.1",
+]

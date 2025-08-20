@@ -1,0 +1,28 @@
+from collections.abc import Callable
+
+SingleStringInput = Callable[[str], None]
+
+def accept_single_string_input(func: SingleStringInput) -> None:
+    pass
+
+
+def string_name(name: str) -> None:
+    pass
+
+
+def string_value(value: str) -> None:
+    pass
+
+
+def int_value(value: int) -> None:
+    pass
+
+
+def new_name(name: str) -> str:
+    return name
+
+
+accept_single_string_input(string_name)
+accept_single_string_input(string_value)
+accept_single_string_input(int_value)  # expect-type-error
+accept_single_string_input(new_name)  # expect-type-error
